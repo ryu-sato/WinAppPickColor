@@ -1,0 +1,119 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 日本語 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_JPN)
+#ifdef _WIN32
+LANGUAGE LANG_JAPANESE, SUBLANG_DEFAULT
+#pragma code_page(932)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_MASK                BITMAP  DISCARDABLE     "res\\mask.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+PICKCOLOR MENU DISCARDABLE 
+BEGIN
+    POPUP "表示"
+    BEGIN
+        MENUITEM "カラー情報ウィンドウ",        IDM_VIEW_CLRWND
+        MENUITEM "ビットマップウィンドウ",      IDM_VIEW_BMPWND
+        MENUITEM "取得した色",                  IDM_SHOW_COLOR
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_ACCELERATOR ACCELERATORS DISCARDABLE 
+BEGIN
+    VK_F1,          IDM_PICKCOLOR,          VIRTKEY, NOINVERT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_PICKCOLOR DIALOGEX 0, 0, 65, 38
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Pick Color"
+FONT 12, "ＭＳ Ｐゴシック"
+BEGIN
+    LTEXT           "",IDC_COLOR,1,0,14,25,NOT WS_GROUP,WS_EX_STATICEDGE
+    CONTROL         "",IDC_LENS,"Static",SS_BLACKFRAME,15,0,22,25
+    LTEXT           "R",IDC_STATIC,40,1,8,8
+    LTEXT           "G",IDC_STATIC,40,9,8,8
+    LTEXT           "B",IDC_STATIC,40,17,8,8
+    RTEXT           "999",IDC_RED,51,1,11,8
+    RTEXT           "999",IDC_GREEN,51,9,11,8
+    RTEXT           "999",IDC_BLUE,51,17,11,8
+    CTEXT           "FFFFFF",IDC_HEXADECIMAL,36,27,29,8
+END
+
+#endif    // 日本語 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
